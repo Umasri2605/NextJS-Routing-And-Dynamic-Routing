@@ -10,8 +10,7 @@ function Recipes({ recipes }) {
           <li key={recipe.id}>
             <Link
               href={`/recipes/${recipe.id}`}
-              className="block bg-white rounded-2xl shadow-md p-4 text-center hover:shadow-xl hover:scale-105 transition-transform duration-300"
-            >
+              className="block bg-white rounded-2xl shadow-md p-4 text-center hover:shadow-xl hover:scale-105 transition-transform duration-300">
               <h2 className="text-lg font-semibold">{recipe.name}</h2>
             </Link>
           </li>
